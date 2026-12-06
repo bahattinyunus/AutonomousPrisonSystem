@@ -141,3 +141,7 @@ University Student in Of, Trabzon
 
 [![GitHub](https://img.shields.io/badge/GitHub-BahattinYunus-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahattin%20Yunus%20Çetin-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bahattinyunus/)
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
